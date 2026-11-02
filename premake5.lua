@@ -25,6 +25,7 @@ project "dasimgui"
 
     includedirs {
         "src",
+        "src/bind",
     }
 
     externalincludedirs {
@@ -34,6 +35,7 @@ project "dasimgui"
 
     defines {
         "IMGUI_DISABLE_OBSOLETE_FUNCTIONS",
+        "IMGUI_USE_WCHAR32",
         "DAS_ENABLE_EXCEPTIONS=1",
         "DAS_SMART_PTR_DEBUG=1",
         "DAS_ENABLE_DLL=1",
